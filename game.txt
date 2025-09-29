@@ -1,0 +1,16 @@
+[Site &quot;https://lichess.org/CGgzBhil&quot;]
+[Date &quot;2024.02.09&quot;]
+[White &quot;Anonymous&quot;]
+[Black &quot;Anonymous&quot;]
+[Result &quot;*&quot;]
+[UTCDate &quot;2024.02.09&quot;]
+[UTCTime &quot;18:33:10&quot;]
+[WhiteElo &quot;?&quot;]
+[BlackElo &quot;?&quot;]
+[Variant &quot;Standard&quot;]
+[TimeControl &quot;-&quot;]
+[ECO &quot;B01&quot;]
+[Opening &quot;Scandinavian Defense&quot;]
+[Termination &quot;Unterminated&quot;]
+
+1. e4 d5 2. exd5 e6 3. dxe6 Qd7 4. exd7+ Ke7 5. d3 Kf6 6. Ne2 Na6 7. d8=Q+

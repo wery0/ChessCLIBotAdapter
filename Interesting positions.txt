@@ -1,0 +1,1 @@
+Double mate (w to move): position startpos moves f2f3 e7e6 g2g4 f8a3 c2c3 d8g5 d1b3 b8a6 b3a3 e8d8 a3b4 a6b8 b1a3 b8a6 b2b3 a6b8 c1b2 b8a6 a1d1 a6b8
